@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "command": "deliver",
+  "status": "pending",
+  "receiptId": "b392e89a-3da4-479f-936c-3e50da36f878",
+  "input": "E:\\arison99\\TENANT\\graphhopper\\.archify\\architecture-map-service-engines-20261022-1430\\candidate.json",
+  "output": "E:\\arison99\\TENANT\\graphhopper\\.archify\\architecture-map-service-engines-20261022-1430\\local-map-service.html"
+}
